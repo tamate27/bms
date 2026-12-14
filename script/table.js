@@ -32,9 +32,9 @@ function makeBMSTable(info, mark) {
     // レベル表記
     $("<td>" + info[i].level + "</td>").appendTo(str);
     // score viewer
-    $("<td align='center'><a href='http://www.ribbit.xyz/bms/score/view?md5=" + info[i].md5 + "' target='_blank'> ■ </a></td>").appendTo(str);
+    $("<td align='center'><a href='https://bms-score-viewer.pages.dev/view?md5=" + info[i].md5 + "' target='_blank'> ■ </a></td>").appendTo(str);
     // タイトル
-    $("<td>" + "<a href='http://www.dream-pro.info/~lavalse/LR2IR/search.cgi?mode=ranking&bmsmd5=" + info[i].md5 + "' target='_blank'>" + info[i].title + "</a></td>").appendTo(str);
+    $("<td>" + "<a href='https://ir.stellabms.xyz/charts/" + info[i].md5 + "' target='_blank'>" + info[i].title + "</a></td>").appendTo(str);
     // アーティスト
     var astr = "";
     if(info[i].url != (null || "")) {
